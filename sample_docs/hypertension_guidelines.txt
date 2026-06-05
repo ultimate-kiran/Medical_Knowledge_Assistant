@@ -1,0 +1,114 @@
+CLINICAL GUIDELINE: HYPERTENSION — DIAGNOSIS AND MANAGEMENT
+Published by: Indian Hypertension Control Initiative (IHCI) / WHO Reference
+Last Updated: March 2026
+
+1. CLASSIFICATION OF BLOOD PRESSURE
+─────────────────────────────────────
+Category              Systolic (mmHg)    Diastolic (mmHg)
+Normal                < 120              < 80
+Elevated              120-129            < 80
+Stage 1 Hypertension  130-139            80-89
+Stage 2 Hypertension  ≥ 140              ≥ 90
+Hypertensive Crisis   > 180              > 120
+
+Diagnosis requires:
+- Average of 2-3 readings on 2-3 separate occasions
+- Ambulatory BP monitoring (ABPM) or home BP monitoring recommended for confirmation
+- White coat hypertension should be ruled out
+
+2. INITIAL EVALUATION
+─────────────────────
+At diagnosis, perform:
+- Complete blood count (CBC)
+- Serum electrolytes (Na, K, Ca)
+- Renal function (Creatinine, BUN, eGFR)
+- Fasting lipid profile
+- Fasting glucose and HbA1c
+- Urinalysis with albumin-to-creatinine ratio
+- 12-lead ECG
+- Echocardiography (if clinical indication)
+
+3. FIRST-LINE MEDICATIONS
+─────────────────────────
+For most patients, choose from these four classes:
+
+A. ACE Inhibitors:
+   - Enalapril: 5-40 mg daily (1-2 doses)
+   - Ramipril: 2.5-20 mg daily (1-2 doses)
+   - Lisinopril: 10-40 mg once daily
+   Side effects: Dry cough (10-15%), angioedema (rare), hyperkalemia
+   Contraindicated in: Pregnancy, bilateral renal artery stenosis, angioedema history
+
+B. ARBs (Angiotensin Receptor Blockers):
+   - Losartan: 50-100 mg daily (1-2 doses)
+   - Telmisartan: 20-80 mg once daily
+   - Valsartan: 80-320 mg once daily
+   Side effects: Hyperkalemia, dizziness
+   Preferred when: ACE inhibitor cough occurs
+
+C. Calcium Channel Blockers (CCBs):
+   - Amlodipine: 2.5-10 mg once daily
+   - Nifedipine ER: 30-90 mg once daily
+   Side effects: Peripheral edema, headache, flushing
+   Preferred in: Elderly patients, isolated systolic hypertension
+
+D. Thiazide Diuretics:
+   - Hydrochlorothiazide: 12.5-50 mg once daily
+   - Chlorthalidone: 12.5-25 mg once daily (preferred)
+   - Indapamide: 1.25-2.5 mg once daily
+   Side effects: Hypokalemia, hyperuricemia, hyponatremia
+   Preferred in: Elderly, heart failure, salt-sensitive hypertension
+
+4. COMBINATION THERAPY
+──────────────────────
+If BP not at target after 4 weeks of monotherapy, use combinations:
+- ACE Inhibitor/ARB + CCB (preferred first combination)
+- ACE Inhibitor/ARB + Thiazide diuretic
+- CCB + Thiazide diuretic
+
+Triple therapy if needed:
+- ACE Inhibitor/ARB + CCB + Thiazide diuretic
+
+Never combine: ACE Inhibitor + ARB (increased risk of renal failure, hyperkalemia)
+
+5. SPECIAL POPULATIONS
+──────────────────────
+Diabetes + Hypertension:
+- Target: < 130/80 mmHg
+- Preferred: ACE Inhibitor or ARB (renal protection)
+- Add CCB or thiazide as needed
+
+Chronic Kidney Disease:
+- Target: < 130/80 mmHg
+- Preferred: ACE Inhibitor or ARB
+- Monitor potassium and creatinine closely
+- Avoid thiazides if eGFR < 30 (use loop diuretics instead)
+
+Pregnancy:
+- Target: < 140/90 mmHg
+- Safe medications: Labetalol, Nifedipine, Methyldopa
+- Contraindicated: ACE Inhibitors, ARBs, direct renin inhibitors
+
+Elderly (≥ 65 years):
+- Target: < 130/80 mmHg (if tolerated)
+- Start with lower doses
+- Preferred: CCB or Thiazide diuretic
+- Monitor for orthostatic hypotension
+
+6. LIFESTYLE MODIFICATIONS
+──────────────────────────
+- DASH diet: Rich in fruits, vegetables, whole grains, low-fat dairy
+- Sodium restriction: < 2300 mg/day (ideally < 1500 mg/day)
+- Physical activity: 150 minutes/week moderate-intensity exercise
+- Weight management: BMI target 18.5-24.9 kg/m²
+- Alcohol limitation: ≤ 2 drinks/day (men), ≤ 1 drink/day (women)
+- Smoking cessation: Immediate and complete
+- Stress management: Meditation, yoga, breathing exercises
+- Potassium intake: Increase through diet (bananas, potatoes, spinach)
+
+7. FOLLOW-UP SCHEDULE
+─────────────────────
+- Monthly until BP at target
+- Every 3-6 months once stable
+- Annual comprehensive review: labs, ECG, medication review
+- Home BP monitoring recommended: 2 readings morning and evening for 7 days before each visit

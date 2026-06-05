@@ -1,0 +1,104 @@
+CLINICAL REFERENCE: COMMON DRUG INTERACTIONS IN PRIMARY CARE
+Published by: Clinical Pharmacology Reference Guide
+Last Updated: February 2026
+
+1. CRITICAL INTERACTIONS (AVOID COMBINATION)
+─────────────────────────────────────────────
+
+1.1 Warfarin + NSAIDs (Ibuprofen, Naproxen, Diclofenac)
+    Risk: Major bleeding (GI hemorrhage)
+    Mechanism: NSAIDs inhibit platelet function + displace warfarin from protein binding
+    Alternative: Use Paracetamol (Acetaminophen) for pain
+    Monitoring: If unavoidable, check INR within 3-5 days, use PPI cover
+
+1.2 ACE Inhibitors + Potassium-Sparing Diuretics (Spironolactone)
+    Risk: Life-threatening hyperkalemia (K+ > 6.0 mEq/L)
+    Mechanism: Both reduce potassium excretion
+    Monitoring: Check serum potassium within 1 week, then monthly
+    Action: Hold if K+ > 5.5, discontinue if K+ > 6.0
+
+1.3 Metformin + Iodinated Contrast Dye (CT scan contrast)
+    Risk: Lactic acidosis
+    Mechanism: Contrast may impair renal function, reducing metformin clearance
+    Protocol: Stop Metformin 48 hours before contrast procedure
+              Check renal function (eGFR) 48 hours after procedure
+              Resume Metformin only if eGFR is stable
+
+1.4 SSRIs + MAOIs
+    Risk: Serotonin syndrome (potentially fatal)
+    Symptoms: Agitation, hyperthermia, tachycardia, rigidity, clonus
+    Rule: Minimum 14-day washout between SSRI and MAOI
+    Never combine: Fluoxetine with any MAOI (5-week washout due to long half-life)
+
+1.5 Methotrexate + Trimethoprim/Sulfamethoxazole (Bactrim)
+    Risk: Pancytopenia, bone marrow suppression
+    Mechanism: Both are folate antagonists — synergistic toxicity
+    Alternative antibiotics: Amoxicillin, Azithromycin
+
+2. SIGNIFICANT INTERACTIONS (USE WITH CAUTION)
+──────────────────────────────────────────────
+
+2.1 Statins + Macrolide Antibiotics (Erythromycin, Clarithromycin)
+    Risk: Rhabdomyolysis (muscle breakdown)
+    Mechanism: Macrolides inhibit CYP3A4, increasing statin levels
+    Most affected: Simvastatin, Atorvastatin
+    Safe alternatives: Azithromycin (minimal CYP3A4 inhibition)
+    Action: Temporarily hold statin during macrolide course
+
+2.2 Amlodipine + Simvastatin
+    Risk: Increased myopathy/rhabdomyolysis risk
+    Mechanism: Amlodipine inhibits CYP3A4, increases simvastatin exposure
+    Limit: Simvastatin dose should not exceed 20 mg when combined with Amlodipine
+    Alternative: Switch to Atorvastatin or Rosuvastatin
+
+2.3 Ciprofloxacin + Theophylline
+    Risk: Theophylline toxicity (seizures, cardiac arrhythmias)
+    Mechanism: Ciprofloxacin inhibits CYP1A2, reducing theophylline clearance
+    Monitoring: Check theophylline levels, reduce dose by 30-50%
+    Alternative: Use Levofloxacin (less CYP1A2 inhibition)
+
+2.4 Levothyroxine + Calcium/Iron/Antacids
+    Risk: Reduced thyroid hormone absorption
+    Mechanism: Calcium, iron, and aluminum bind levothyroxine in the gut
+    Rule: Take Levothyroxine on empty stomach, 4 hours apart from calcium/iron
+    Timing: Take Levothyroxine 30-60 minutes before breakfast
+
+2.5 Clopidogrel + Omeprazole
+    Risk: Reduced antiplatelet effect of Clopidogrel
+    Mechanism: Omeprazole inhibits CYP2C19, reducing conversion to active metabolite
+    Alternative PPI: Pantoprazole (minimal CYP2C19 inhibition)
+    Note: Lansoprazole is also acceptable
+
+3. COMMON FOOD-DRUG INTERACTIONS
+─────────────────────────────────
+
+3.1 Warfarin + Vitamin K-rich foods (spinach, kale, broccoli)
+    Effect: Reduced anticoagulant effect
+    Advice: Maintain consistent Vitamin K intake, don't suddenly increase/decrease
+    Monitoring: Check INR if dietary changes occur
+
+3.2 MAOIs + Tyramine-rich foods (aged cheese, wine, soy sauce, fermented foods)
+    Risk: Hypertensive crisis (severe headache, stroke risk)
+    Mechanism: MAOIs prevent tyramine breakdown, causing norepinephrine surge
+    Rule: Strict tyramine-free diet while on MAOIs and 2 weeks after stopping
+
+3.3 Grapefruit + Multiple Medications
+    Affected drugs: Simvastatin, Atorvastatin, Felodipine, Cyclosporine, Midazolam
+    Mechanism: Grapefruit inhibits intestinal CYP3A4, increasing drug absorption
+    Rule: Avoid grapefruit/grapefruit juice with affected medications
+    Duration: Effect lasts 24-72 hours after grapefruit consumption
+
+3.4 Tetracyclines/Fluoroquinolones + Dairy/Calcium
+    Risk: Reduced antibiotic absorption (30-50% reduction)
+    Mechanism: Calcium chelates the antibiotic in the gut
+    Rule: Take antibiotics 2 hours before or 6 hours after dairy products
+
+4. MONITORING PROTOCOLS FOR HIGH-RISK COMBINATIONS
+───────────────────────────────────────────────────
+When a potentially interacting combination is clinically necessary:
+
+- Warfarin combinations: Check INR at 3, 5, and 7 days after starting/stopping interacting drug
+- ACE + Spironolactone: Check K+ and creatinine at 1 week, 1 month, then quarterly
+- Digoxin + Amiodarone: Reduce digoxin dose by 50%, check level at 1 week
+- Lithium + NSAIDs: Check lithium level within 5 days, watch for toxicity signs
+- Methotrexate + any new drug: Check CBC and LFTs within 1-2 weeks

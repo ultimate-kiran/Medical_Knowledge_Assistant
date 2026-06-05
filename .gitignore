@@ -1,0 +1,49 @@
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# ─── Virtual Environment ───
+.venv/
+venv/
+env/
+
+# ─── Environment Variables (SECRETS) ───
+.env
+*.env.local
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*~
+
+# ─── ChromaDB Data ───
+chroma_data/
+
+# ─── Uploads & Temp Files ───
+uploads/
+outputs/
+
+# ─── Test PDFs ───
+test_*.pdf
+
+# ─── Database ───
+*.db
+*.sqlite3
+
+# ─── OS Files ───
+.DS_Store
+Thumbs.db
+
+# ─── Logs ───
+*.log
+
+# ─── Testing ───
+.pytest_cache/
+.coverage
+htmlcov/

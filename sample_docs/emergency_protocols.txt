@@ -1,0 +1,156 @@
+EMERGENCY MEDICINE PROTOCOLS — QUICK REFERENCE
+Published by: Emergency Department Clinical Standards
+Last Updated: April 2026
+
+1. ACUTE MYOCARDIAL INFARCTION (HEART ATTACK) — STEMI Protocol
+──────────────────────────────────────────────────────────────────
+
+Recognition:
+- Chest pain > 20 minutes, not relieved by rest or nitroglycerin
+- ECG: ST elevation ≥ 1mm in 2 contiguous leads, or new LBBB
+- Biomarkers: Troponin I or T elevated (may be normal in first 3-6 hours)
+
+Immediate Actions (First 10 minutes):
+1. 12-lead ECG within 10 minutes of arrival
+2. IV access (two large-bore IVs)
+3. Continuous cardiac monitoring
+4. Oxygen only if SpO2 < 94% (do NOT give routinely)
+5. Aspirin 325 mg chewed immediately (if no contraindication)
+
+MONA Protocol (Modified):
+- Morphine: 2-4 mg IV (only if pain persists despite nitrates)
+- Oxygen: Only if SpO2 < 94%
+- Nitroglycerin: 0.4 mg sublingual every 5 min (max 3 doses). Contraindicated if SBP < 90 or if patient took PDE5 inhibitor (Sildenafil/Viagra) in last 24-48 hours
+- Aspirin: 325 mg chewed (already given)
+
+Anticoagulation:
+- Heparin (UFH): 60 units/kg bolus (max 4000 units), then 12 units/kg/hr infusion
+- OR Enoxaparin: 1 mg/kg SC every 12 hours
+
+Reperfusion (GOAL: Door-to-Balloon < 90 minutes):
+- Primary PCI (preferred): Transfer to cath lab immediately
+- Fibrinolysis (if PCI not available within 120 minutes):
+  Tenecteplase (TNK) — weight-based single IV bolus
+  < 60 kg: 30 mg | 60-69 kg: 35 mg | 70-79 kg: 40 mg | 80-89 kg: 45 mg | ≥ 90 kg: 50 mg
+
+2. ANAPHYLAXIS PROTOCOL
+───────────────────────
+
+Recognition:
+- Rapid onset (minutes to hours) after allergen exposure
+- Two or more systems involved: Skin (hives, swelling), Respiratory (wheeze, stridor),
+  Cardiovascular (hypotension, tachycardia), GI (vomiting, diarrhea)
+- OR hypotension alone after exposure to KNOWN allergen
+
+IMMEDIATE Treatment:
+1. EPINEPHRINE IM (FIRST-LINE — do NOT delay):
+   - Adults: Epinephrine 1:1000 (1 mg/mL) — 0.3-0.5 mg IM in anterolateral thigh
+   - Children: 0.01 mg/kg IM (max 0.3 mg)
+   - May repeat every 5-15 minutes if no improvement
+   - AUTO-INJECTOR: EpiPen 0.3 mg (adult), EpiPen Jr 0.15 mg (child < 30 kg)
+
+2. Position: Supine with legs elevated (if hypotensive). Sitting up if respiratory distress.
+   Do NOT sit up or stand a hypotensive patient (risk of cardiac arrest)
+
+3. IV Fluids: Normal Saline bolus 1-2 liters rapidly (adults), 20 mL/kg (children)
+
+4. Adjunctive Medications (AFTER epinephrine):
+   - Diphenhydramine (Benadryl): 25-50 mg IV/IM
+   - Ranitidine: 50 mg IV (or Famotidine 20 mg IV)
+   - Methylprednisolone: 125 mg IV (prevents biphasic reaction)
+   - Salbutamol nebulization: 2.5-5 mg if bronchospasm persists
+
+5. Observation: Minimum 4-6 hours (8-12 hours if severe or biphasic risk)
+6. Discharge: Prescribe EpiPen, allergy referral, written anaphylaxis action plan
+
+3. ACUTE ASTHMA EXACERBATION
+─────────────────────────────
+
+Severity Assessment:
+- Mild-Moderate: Can speak in sentences, RR < 30, SpO2 > 92%, HR < 120
+- Severe: Can only speak in words, RR > 30, SpO2 < 92%, HR > 120, accessory muscle use
+- Life-threatening: Silent chest, cyanosis, bradycardia, altered consciousness, SpO2 < 88%
+
+Treatment — Mild-Moderate:
+1. Salbutamol (Albuterol) nebulization: 2.5-5 mg every 20 min x 3 doses
+2. Ipratropium bromide: 500 mcg nebulized with first salbutamol dose
+3. Prednisolone: 40-50 mg oral OR Methylprednisolone 60-125 mg IV
+4. Oxygen: Maintain SpO2 94-98%
+
+Treatment — Severe:
+1. Continuous salbutamol nebulization: 10-15 mg/hour
+2. Ipratropium: 500 mcg every 20 min x 3 doses
+3. Methylprednisolone: 125 mg IV
+4. Magnesium sulfate: 2g IV over 20 minutes (single dose)
+5. Consider IV Salbutamol if no response to nebulized
+6. Prepare for intubation if deteriorating
+
+4. DIABETIC KETOACIDOSIS (DKA) Protocol
+────────────────────────────────────────
+
+Diagnosis:
+- Blood glucose > 250 mg/dL
+- Arterial pH < 7.30 or serum bicarbonate < 18 mEq/L
+- Serum ketones positive or urine ketones ≥ 2+
+- Anion gap > 12
+
+Treatment Protocol:
+Hour 0-1 (Resuscitation):
+1. Normal Saline: 1-1.5 liters in first hour
+2. Insulin: Regular insulin 0.1-0.14 units/kg/hour IV infusion
+   (Do NOT give bolus in mild-moderate DKA)
+3. Potassium: Check immediately
+   - K+ < 3.3: Hold insulin, replace K+ first (40 mEq/hr)
+   - K+ 3.3-5.3: Add 20-30 mEq K+ to each liter of IV fluid
+   - K+ > 5.3: Do not add K+, recheck in 2 hours
+4. Labs: BMP every 2 hours, glucose every 1 hour
+
+Hour 1-24 (Maintenance):
+5. Fluids: NS 250-500 mL/hr (adjust based on hydration, cardiac status)
+6. When glucose < 200 mg/dL:
+   - Change to D5 0.45% NS
+   - Reduce insulin to 0.02-0.05 units/kg/hr
+   - Target glucose 150-200 mg/dL (do NOT drop too fast)
+7. Bicarbonate: Only if pH < 6.9 (100 mEq NaHCO3 in 400 mL water over 2 hours)
+
+Resolution Criteria:
+- pH > 7.30
+- Bicarbonate > 18 mEq/L
+- Anion gap ≤ 12
+- Patient able to eat
+
+Transition to subcutaneous insulin:
+- Give SC insulin 2 hours BEFORE stopping IV insulin
+- Overlap is critical to prevent rebound DKA
+
+5. STROKE — ACUTE ISCHEMIC STROKE Protocol
+────────────────────────────────────────────
+
+Recognition (BE-FAST):
+- Balance: Sudden loss of balance/coordination
+- Eyes: Sudden visual changes
+- Face: Facial drooping (ask to smile)
+- Arms: Arm weakness/drift
+- Speech: Slurred or absent speech
+- Time: Note time of symptom onset — CRITICAL
+
+Immediate Actions:
+1. CT Head (non-contrast): Within 20 minutes of arrival — RULE OUT hemorrhage
+2. Blood glucose: Correct hypoglycemia immediately (can mimic stroke)
+3. Blood pressure: Do NOT lower unless > 220/120 (or > 185/110 if tPA candidate)
+4. NPO (nothing by mouth) until swallow assessment
+
+Thrombolysis (tPA — Alteplase):
+- Eligibility: Symptom onset < 4.5 hours, no contraindications
+- Dose: 0.9 mg/kg IV (max 90 mg). Give 10% as bolus, rest over 60 minutes
+- Door-to-Needle target: < 60 minutes
+- Monitor: Neuro checks every 15 minutes during infusion, then hourly for 24 hours
+- BP target during/after tPA: < 180/105 mmHg
+
+Contraindications for tPA:
+- Active internal bleeding
+- Recent surgery (< 14 days)
+- Recent stroke or head trauma (< 3 months)
+- Platelet count < 100,000
+- INR > 1.7 or PT > 15 seconds
+- Blood glucose < 50 mg/dL

@@ -1,0 +1,95 @@
+CLINICAL GUIDELINE: TYPE 2 DIABETES MELLITUS — MANAGEMENT PROTOCOL
+Published by: National Institute of Clinical Excellence (Reference Guide)
+Last Updated: January 2026
+
+1. DIAGNOSIS CRITERIA
+─────────────────────
+Type 2 Diabetes is diagnosed when any of the following criteria are met:
+- Fasting Plasma Glucose (FPG) ≥ 126 mg/dL (7.0 mmol/L)
+- 2-hour Plasma Glucose ≥ 200 mg/dL (11.1 mmol/L) during OGTT
+- HbA1c ≥ 6.5% (48 mmol/mol)
+- Random Plasma Glucose ≥ 200 mg/dL with classic symptoms
+
+Pre-diabetes is diagnosed when:
+- FPG: 100-125 mg/dL (Impaired Fasting Glucose)
+- 2-hour OGTT: 140-199 mg/dL (Impaired Glucose Tolerance)
+- HbA1c: 5.7-6.4%
+
+2. FIRST-LINE TREATMENT
+───────────────────────
+Metformin (Glucophage) is the recommended first-line medication:
+- Starting dose: 500 mg once daily with meals
+- Titrate by 500 mg every 1-2 weeks
+- Maximum dose: 2000-2550 mg/day in divided doses
+- Target HbA1c: < 7.0% for most adults
+
+Contraindications for Metformin:
+- eGFR < 30 mL/min/1.73m² (contraindicated)
+- eGFR 30-45 mL/min/1.73m² (reduce dose, do not initiate)
+- Active liver disease or hepatic impairment
+- Acute conditions predisposing to lactic acidosis
+- History of lactic acidosis
+
+Common side effects: Gastrointestinal (nausea, diarrhea, abdominal pain)
+Recommendation: Start low, titrate slowly, take with food
+
+3. SECOND-LINE TREATMENT OPTIONS
+─────────────────────────────────
+If HbA1c target not achieved with Metformin alone after 3-6 months, add:
+
+Option A — SGLT2 Inhibitors (preferred if cardiovascular/renal benefit needed):
+  - Empagliflozin (Jardiance): 10-25 mg once daily
+  - Dapagliflozin (Farxiga): 5-10 mg once daily
+  - Benefits: Weight loss, cardiovascular protection, renal protection
+  - Risks: UTI, genital infections, diabetic ketoacidosis (rare)
+
+Option B — GLP-1 Receptor Agonists (preferred if weight management priority):
+  - Liraglutide (Victoza): 0.6-1.8 mg SC daily
+  - Semaglutide (Ozempic): 0.25-1.0 mg SC weekly
+  - Dulaglutide (Trulicity): 0.75-1.5 mg SC weekly
+  - Benefits: Significant weight loss, cardiovascular protection
+  - Risks: Nausea, vomiting, pancreatitis risk, thyroid C-cell tumors (animal studies)
+
+Option C — DPP-4 Inhibitors:
+  - Sitagliptin (Januvia): 100 mg once daily
+  - Linagliptin (Tradjenta): 5 mg once daily
+  - Benefits: Weight neutral, well tolerated
+  - Risks: Rare pancreatitis, joint pain
+
+Option D — Sulfonylureas:
+  - Glimepiride: 1-8 mg once daily
+  - Gliclazide: 40-320 mg daily
+  - Benefits: Inexpensive, effective
+  - Risks: Hypoglycemia, weight gain
+
+4. INSULIN THERAPY
+──────────────────
+Consider insulin when:
+- HbA1c > 10% at diagnosis
+- Symptomatic hyperglycemia
+- Failure of oral medications to achieve target
+
+Basal Insulin Options:
+- Insulin Glargine (Lantus): Start 10 units at bedtime, titrate by 2 units every 3 days
+- Insulin Detemir (Levemir): Start 10 units, once or twice daily
+- Insulin Degludec (Tresiba): Start 10 units once daily, ultra-long acting
+
+5. MONITORING SCHEDULE
+──────────────────────
+- HbA1c: Every 3 months until stable, then every 6 months
+- Blood glucose self-monitoring: As per individual plan
+- Renal function (eGFR, urine albumin): Annually
+- Lipid profile: Annually
+- Eye examination: Annually (dilated fundoscopy)
+- Foot examination: At every visit, comprehensive annually
+- Blood pressure: Every visit, target < 130/80 mmHg
+- BMI/Weight: Every visit
+
+6. LIFESTYLE MODIFICATIONS
+──────────────────────────
+- Medical nutrition therapy: Reduce refined carbohydrates, increase fiber
+- Physical activity: 150 minutes/week moderate-intensity aerobic exercise
+- Weight management: Target 5-10% weight loss if overweight/obese
+- Smoking cessation: Mandatory counseling and support
+- Alcohol: Limit to 1 drink/day (women), 2 drinks/day (men)
+- Sleep: 7-9 hours per night, screen for sleep apnea if obese

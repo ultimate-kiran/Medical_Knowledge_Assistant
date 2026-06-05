@@ -1,0 +1,35 @@
+{
+  "answer": "The first-line treatment for diabetes is Metformin (Glucophage), with a starting dose of 500 mg once daily with meals. The target HbA1c is < 7.0% for most adults. \n\nThis is for educational reference only.",
+  "sources": [
+    {
+      "content": "CLINICAL GUIDELINE: TYPE 2 DIABETES MELLITUS — MANAGEMENT PROTOCOL\nPublished by: National Institute of Clinical Excellence (Reference Guide)\nLast Updated: January 2026\n\n1. DIAGNOSIS CRITERIA\n─────────",
+      "source": "diabetes_management.txt",
+      "relevance": 0.0161
+    },
+    {
+      "content": "2. FIRST-LINE TREATMENT\n───────────────────────\nMetformin (Glucophage) is the recommended first-line medication:\n- Starting dose: 500 mg once daily with meals\n- Titrate by 500 mg every 1-2 weeks\n- Max",
+      "source": "diabetes_management.txt",
+      "relevance": 0.0158
+    },
+    {
+      "content": "Treatment — Severe:\n1. Continuous salbutamol nebulization: 10-15 mg/hour\n2. Ipratropium: 500 mcg every 20 min x 3 doses\n3. Methylprednisolone: 125 mg IV\n4. Magnesium sulfate: 2g IV over 20 minutes (si",
+      "source": "emergency_protocols.txt",
+      "relevance": 0.0157
+    },
+    {
+      "content": "4. INSULIN THERAPY\n──────────────────\nConsider insulin when:\n- HbA1c > 10% at diagnosis\n- Symptomatic hyperglycemia\n- Failure of oral medications to achieve target\n\nBasal Insulin Options:\n- Insulin Gl",
+      "source": "diabetes_management.txt",
+      "relevance": 0.0155
+    },
+    {
+      "content": "4. COMBINATION THERAPY\n──────────────────────\nIf BP not at target after 4 weeks of monotherapy, use combinations:\n- ACE Inhibitor/ARB + CCB (preferred first combination)\n- ACE Inhibitor/ARB + Thiazide",
+      "source": "hypertension_guidelines.txt",
+      "relevance": 0.0155
+    }
+  ],
+  "intent": "factual",
+  "strategy": "single",
+  "is_grounded": true,
+  "sub_queries": [],
+  "time_ms": 8271.93
+}
